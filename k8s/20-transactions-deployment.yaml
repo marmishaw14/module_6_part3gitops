@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/marmishaw14/module_6_part3-transactions:latest
+          image: ghcr.io/marmishaw14/module_6_part_3-transactions:e609283884b6019cf85e465f7f53d2eb43d0721c
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
